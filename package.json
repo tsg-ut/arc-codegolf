@@ -19,7 +19,7 @@
 	},
 	"dependencies": {
 		"@solidjs/router": "^2.0.1",
-		"@solidjs/start": "^2.2.3",
+		"@solidjs/start": "^2.2.4",
 		"bootstrap": "^5.3.9",
 		"concurrently": "^10.0.7",
 		"firebase": "^13.4.0",
