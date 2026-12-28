@@ -24,7 +24,7 @@
 		"concurrently": "^10.1.0",
 		"firebase": "^13.5.1",
 		"remeda": "^2.62.4",
-		"solid-bootstrap": "^1.0.21",
+		"solid-bootstrap": "^2.0.0",
 		"solid-firebase": "^0.3.0",
 		"solid-js": "^2.0.6",
 		"vinxi": "^0.5.11",
